@@ -12,7 +12,7 @@ WBSBlog is an open source *Wordpress* client for iOS, released under the Apache 
 2.翻译REST—API官方文档
 3.参考学习Wordpress社区官方的Wordpress-Api
 
-所以在这里，如果有看到这个项目并且对于REST-API（JSON）开发文档翻译和学习有兴趣的伙伴，欢迎加入，请直接站内![issues](https://github.com/webersongao/WBSBlog/issues)我
+所以在这里，如果有看到这个项目并且对于REST-API（JSON）开发文档翻译和学习有兴趣的伙伴，欢迎加入，请直接站内[issues](https://github.com/webersongao/WBSBlog/issues)我
 
 ## 目录简介
 * API ——— 包含API和API返回数据的封装模型
@@ -25,19 +25,19 @@ WBSBlog is an open source *Wordpress* client for iOS, released under the Apache 
 ---
 1、博客首页
 
-![](OtherResource/1.png)
+![](https://github.com/webersongao/WBSBlog/blob/master/OtherResource/1.png)
 
 2、导航
 
-![](OtherResource/2.png)
+![](https://github.com/webersongao/WBSBlog/blob/master/OtherResource/3.png)
 
 3、发布
 
-![](OtherResource/3.png)
+![](https://github.com/webersongao/WBSBlog/blob/master/OtherResource/3.png)
 
 4、设置
 
-![](OtherResource/4.png)
+![](https://github.com/webersongao/WBSBlog/blob/master/OtherResource/4.png)
 
 ## 运行项目
 1. 下载zip文件
